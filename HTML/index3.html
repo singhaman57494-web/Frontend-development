@@ -1,0 +1,97 @@
+<!--                            tables & lists                         -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <thead>
+        <caption>STUDENT DATA</caption>
+        <table>
+            <th calspan="2">
+                Information
+            </th>
+            <ul>
+                <pre><tr>NAME </tr></pre>
+                <tr>MARKS</tr>
+            </ul>
+    </thead>
+
+    <tbody>
+        <ol>
+            <tr>
+                <td>Rohit</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>Ravi</td>
+                <td>88</td>
+            </tr>
+        </ol>
+    </tbody>
+    </table>
+    <hr>
+
+    <!--                      forms in Html       -->
+
+    <p>this is forms related html </p>
+
+    <form action="/action.php">
+        <input type="text" placeholder="username">
+        <input type="password" placeholder="password">
+
+
+        <h3>select your class</h3>
+        <label for="101">
+            <input type="radio" value="class xI" name="class" id="101">class XI
+        </label>
+        <br>
+        <label for="102">
+            <input type="radio" value="class xII" name="class" id="102">class XII
+        </label>
+    </form>
+
+    <!--                         CHECK BOXES                               -->
+
+    <h3>select your subjects</h3>
+    <label for="101">
+        <input type="checkbox" value="math" name="subject" id="101">math
+    </label>
+    <br>
+    <label for="102">
+        <input type="checkbox" value="physics" name="subject" id="102">physics
+    </label>
+    <br>
+    <label for="103">
+        <input type="checkbox" value="chemestry" name="subject" id="103">chemestry
+    </label>
+    <br>
+    <label for="104">
+        <input type="checkbox" value="bio" name="subject" id="104">computer Science
+    </label>
+    <br>
+    <!--                          dropdown -->
+                              
+    <br>
+    <h3>select your city</h3>
+    <select name="city">
+        <option>Dehradoon</option>
+        <option>delhi</option>
+        <option>jaipur</option>
+        <option>Mumbai</option>
+        <option>bengluru</option>
+        <option>goa</option>
+    </select>
+
+    <hr>
+    <textarea name="feedback" id="101" placeholder="please give your valuable feedback here"
+        rows="10">Feedback</textarea>
+
+</body>
+
+</html>
