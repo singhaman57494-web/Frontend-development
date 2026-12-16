@@ -1,0 +1,44 @@
+/*                          color properties                */
+
+h1{
+    color:black;
+}
+
+p {
+    color: blue;
+}
+
+button {
+    color: whitesmoke;
+    background-color: green;
+}
+
+body {
+    background-color: rgb(255, 100, 100);
+}
+
+/*                         selectors                      */
+
+/*1. Universal Selectors        */
+
+* {
+    color: pink;
+}
+
+/*2. Element selectors */
+
+h1 {
+    color: green;
+}
+
+/*3. ID selectors */
+
+#headingone {
+    color: yellow;
+}
+
+/*4. Class selector */
+
+.head {
+    color: blue;
+}
