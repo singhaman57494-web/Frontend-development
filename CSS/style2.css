@@ -1,0 +1,58 @@
+/*                                      text Align                              */
+
+/* 1.text-align - left */
+
+p {
+    text-align: left;
+}
+
+/* 2.text-align - right */
+
+#c {
+    text-align: right;
+}
+
+/* 3.text-align - center */
+
+#d{
+    text-align: center;
+}
+
+
+/*                                     Text Decoration(underline, overline, doted)               */
+
+
+
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+
+a {
+    text-decoration: none; /* remove underline */
+}
+
+#text{
+    text-decoration: underline dashed green;
+}
+
+/*                                     Front-Weight (Normal, bold, bolder, lighter)  */
+
+#h2 {
+    font-weight: normal;
+}
+
+#h3 {
+    font-weight: bold;
+}
+
+#h4 {
+    font-weight: bolder;
+}
+
+#h5 {
+    font-weight: lighter;
+}
+
+/*                                        Font Family                                    */
+
