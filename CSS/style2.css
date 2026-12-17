@@ -56,3 +56,9 @@ a {
 
 /*                                        Font Family                                    */
 
+#two {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*                                        unit in css      */
