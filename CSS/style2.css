@@ -14,7 +14,7 @@ p {
 
 /* 3.text-align - center */
 
-#d{
+#d {
     text-align: center;
 }
 
@@ -23,16 +23,17 @@ p {
 
 
 
-h1{
+h1 {
     text-align: center;
     text-decoration: underline;
 }
 
 a {
-    text-decoration: none; /* remove underline */
+    text-decoration: none;
+    /* remove underline */
 }
 
-#text{
+#text {
     text-decoration: underline dashed green;
 }
 
@@ -56,9 +57,34 @@ a {
 
 /*                                        Font Family                                    */
 
-#two {
+#texttwo {
     text-align: center;
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/*                                        unit in css      */
+/*                                        units in css (height and size)    */
+
+/* 1. Absolute    */
+
+#one {
+    font-size: 25px;
+}
+
+#two {
+    font-size: 20px;
+}
+
+
+/* 1.                            line height */
+
+#textthree {
+    font-size: 15px;
+    line-height: 30px;
+}
+
+
+/*                                     TEXT TRANSFORM(uppercase, lowercase, capitalize &  none*/
+
+#textfour {
+    text-transform:uppercase;
+}
