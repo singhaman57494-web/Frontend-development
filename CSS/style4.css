@@ -1,0 +1,100 @@
+
+/*                     Display properity (inline, block, inline-block, None)             */
+
+#text {
+    background-color: pink;
+    display: inline;
+}
+
+button {
+    display: block;
+}
+
+#box {
+    height: 100px;
+    width:100px;
+    padding: 25px;
+    margin: 25px;
+    background-color: blue;
+    display: inline-block;
+} 
+
+#boxtwo {
+    display: none;
+}
+
+/*                              visibility            */
+
+#boxtwo {
+    visibility: hidden;
+}
+
+/*                             Units in CSS(Relative)       */
+
+/* 1. Percentage(%) */
+
+#box1 {
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    font-size: 10px;
+}
+
+#box2 {
+    height: 50px;
+    width: 30%;
+    background-color: aqua;
+    margin-left: 10px;
+}
+
+/* 2. em      */
+
+#box2 {
+    font-size: 1.5em;
+}
+
+/* 3. rem          (Root em)                    */
+
+#box2 {
+    font-size: 5rem;
+}
+
+/*                                     POSITION Properity (static/ Relative / absolute / fixed) */
+
+
+div {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+/* 1. Static                 */
+
+#one {
+    position: static;
+}
+
+/* 2. relative           */
+
+#two {
+    position: relative;
+    top: 20px;
+    left: 10px;
+}
+
+/* 3. absolute          */
+
+#three {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+
+/*       4. fixed     */
+#four {
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+}
