@@ -1,0 +1,89 @@
+/*                              flexbox properties                        */
+
+body {
+    text-align: center;
+}
+
+div {
+    height: 100px;
+    width: 200px;
+    display: inline-block;
+    border: 2px solid black;
+}
+
+#container {
+    width: 600px;
+    height: 300px;
+    display: flex;
+}
+
+#box1 {
+    background-color: blueviolet;
+}
+#box2 {
+    background-color: brown;
+}
+#box3 {
+    background-color: green;
+    height: 200px;
+}
+#box4 {
+    background-color: peru;
+}
+#box5 {
+    background-color: lightcoral;
+}
+
+/*                                    Flexbox direction(row, row reverse & column , column reverse)                                   */
+
+#container {
+    flex-direction: row-reverse;
+    flex-direction: column;
+    flex-direction: column-reverse;
+    flex-direction: row;
+}
+
+/*                                 Flex properties (for flex container)   
+
+1. justify-content(flex-start, flex-center, flex-end, space-around, space-between, space-evenly)*/
+
+#container {
+    justify-content: center;
+}
+
+/* 2. flex-wrap (nowrap, wrap, wrap-reverse)*/
+
+/* #container {
+    /* flex-wrap: wrap; 
+}*/
+
+/* 3. align-items (flex-start,center)     */
+
+#container {
+    align-items: center;
+}
+
+/*4. align-content(center, flex-start, flex-end)     */
+
+#container {
+    align-content: center;
+}
+
+/*                            FLex Properties for flex Item  */
+
+/* 1. align-self            */
+
+#box2 {
+    align-self: flex-end;
+}
+
+/* 2. flex-grow */
+
+#box3 {
+    flex-grow: 100;
+}
+/* 3. flex-shrink */
+
+#box3 {
+    flex-shrink: 0.5;
+}
