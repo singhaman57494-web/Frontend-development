@@ -67,7 +67,7 @@
 
 /* 3. translate                         */
 
-#four {
+#four{
     width: 100px;
     height: 100px;
     background-color: antiquewhite;
@@ -84,4 +84,54 @@
 
 #four:active {
     background-color: pink;
+}
+
+
+
+/*                        skew         */
+
+#five {
+    width: 100px;
+    height: 100px;
+    background-color: antiquewhite;
+    border: 2px solid black;
+    top: 600px;
+    left:100px;
+
+    transition: all 2s ease-in;
+}
+
+#five:hover {
+    transform: skew(30deg);
+}
+
+#five:active {
+    background-color: pink;
+}
+
+
+/*                          Animation                  */
+
+#six {
+    width: 100px;
+    height: 100px;
+    background-color: antiquewhite;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    left:100px;
+
+    animation-name: colorAnimate;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    animation-delay: 1s;
+    animation-iteration-count: 5;
+    /* animation-direction: alternate; */
+
+}
+
+@keyframes  colorAnimate {
+    from { background-color: antiquewhite;}
+    to {background-color: red;}
+    
 }
