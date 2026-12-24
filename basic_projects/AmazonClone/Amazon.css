@@ -17,6 +17,7 @@
     height: 50px;
     width: 100px;
 }
+
 .logo {
     background-image: url("Amazon_logo.png");
     background-size: cover;
@@ -29,7 +30,7 @@
 }
 
 .border:hover {
-    border:1.5px solid white;
+    border: 1.5px solid white;
 }
 
 /*                  box 2    */
@@ -55,7 +56,7 @@
 .nav-search {
     display: flex;
     justify-content: space-evenly;
-    background-color:pink;
+    background-color: pink;
     width: 620px;
     height: 40px;
     border-radius: 5px;
@@ -91,6 +92,7 @@
 .nav-search:hover {
     border: 2px solid orangered;
 }
+
 /*                  box 4      */
 
 span {
@@ -125,7 +127,7 @@ span {
 }
 
 .panel-ops p {
-    display: inline;   
+    display: inline;
     margin-left: 15px;
 }
 
@@ -141,8 +143,62 @@ span {
 
 /*   hero section     */
 
-.hero-section{
-    background-image: url(https://m.media-amazon.com/images/G/01/AmazonStores/Help/assets/img/hero-image-img1.png);
-    height: 600px;
+.hero-section {
+    background-image: url(hero_image.png);
+    height: 400px;
     background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero-message {
+    background-color: white;
+    color: #0f1111;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    width: 80%;
+    margin-bottom: 25px;
+    
+}
+
+.hero-message a {
+    color: #007185;
+}
+
+/*               shop section */
+
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
+.box {
+    border: none;
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+}
+
+.box-image {
+    height: 370px;
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.box-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.box-content p {
+    color: #007185;
 }
