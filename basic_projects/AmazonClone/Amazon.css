@@ -112,3 +112,37 @@ span {
     font-size: 0.85;
     font-weight: 700;
 }
+
+/*    panel */
+
+.panel {
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.panel-ops p {
+    display: inline;   
+    margin-left: 15px;
+}
+
+.panel-ops {
+    width: 70%;
+    font-size: 0.85rem;
+}
+
+.panel-deals {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/*   hero section     */
+
+.hero-section{
+    background-image: url(https://m.media-amazon.com/images/G/01/AmazonStores/Help/assets/img/hero-image-img1.png);
+    height: 600px;
+    background-size: cover;
+}
